@@ -1,1 +1,1 @@
-Welcome to the FancyManiaLinks Wiki!
+Welcome to the FancyManiaLink Wiki!
